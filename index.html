@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="24Craft — Build reliable film crews across all 24 crafts around real schedules. Free access. Private until both sides accept." />
+
+  <!-- Open Graph for WhatsApp / Instagram / Group previews -->
+  <meta property="og:title" content="24Craft — Founding Crew Waitlist" />
+  <meta property="og:description" content="Great films don't need connections. They need the right team. Free access. Private until both sides accept." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./24craft-logo-transparent.png" />
+
+  <title>24Craft — Waitlist &amp; R&amp;D Survey</title>
+
+  <!-- Brand Typography: Archivo Black, DM Sans, Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Minimal Cinema Opening Intro (total ~2.2s, tap/click anywhere to skip) -->
+  <div id="intro-overlay" class="intro-overlay" role="dialog" aria-label="24Craft Opening Intro">
+    <div class="intro-content">
+      <div class="intro-logo-wrap">
+        <img
+          id="intro-logo-img"
+          src="./24craft-logo-transparent.png"
+          alt="24Craft"
+          class="intro-logo"
+          width="816"
+          height="360"
+          decoding="sync"
+          fetchpriority="high"
+        />
+        <span class="intro-spectrum-line" aria-hidden="true"></span>
+      </div>
+      <div class="intro-caption">
+        <p class="intro-line-primary">Take 60 seconds. Help shape 24Craft.</p>
+        <p class="intro-line-sub">Built by creators, for the crew.</p>
+      </div>
+    </div>
+    <span class="intro-skip-hint" aria-hidden="true">TAP ANYWHERE TO SKIP</span>
+  </div>
+
+  <!-- Atmospheric ambient light wash & delicate film grain (subtle, behind everything) -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <span class="ambient-orb ambient-orb--cobalt"></span>
+    <span class="ambient-orb ambient-orb--cyan"></span>
+    <span class="ambient-orb ambient-orb--gold"></span>
+  </div>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Subtle 2px top spectrum rule (disciplined glowing accent) -->
+  <div class="spectrum-rule" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- ==================== VIEW 1: HERO ==================== -->
+    <section id="view-hero" class="view view--hero is-active" aria-label="24Craft Introduction">
+      <div class="hero-top-meta">
+        <span class="status-pill">
+          <span class="rec-dot" aria-hidden="true"></span>
+          <span>FOUNDING WAITLIST</span>
+        </span>
+        <span id="hero-source-tag" class="mono-meta hidden"></span>
+      </div>
+
+      <main class="hero-main">
+        <!-- Official Transparent 24Craft Logo with soft projector aura & pure typographic fallback -->
+        <div class="logo-stage">
+          <div class="hero-logo-aura" aria-hidden="true"></div>
+          <img
+            id="hero-logo-img"
+            src="./24craft-logo-transparent.png"
+            alt="24Craft"
+            class="brand-logo"
+            width="816"
+            height="360"
+            decoding="async"
+            fetchpriority="high"
+          />
+          <div id="hero-logo-fallback" class="brand-logo-fallback" hidden aria-label="24CRAFT">
+            <svg class="fallback-prism" viewBox="0 0 220 26" width="220" height="26" aria-hidden="true">
+              <defs>
+                <linearGradient id="prismGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#2541E5" />
+                  <stop offset="30%" stop-color="#22D3EE" />
+                  <stop offset="56%" stop-color="#FACC15" />
+                  <stop offset="82%" stop-color="#E62E2D" />
+                  <stop offset="100%" stop-color="#E62E2D" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <polygon points="0,16 112,2 112,14 0,26" fill="url(#prismGrad)" />
+              <polygon points="116,1.5 129,0.2 129,12.2 116,13.5" fill="#E62E2D" />
+              <polygon points="133,0.1 144,-0.8 144,10.6 133,11.6" fill="#E62E2D" fill-opacity="0.88" />
+              <polygon points="148,-1 158,-1.6 158,9 148,9.8" fill="#E62E2D" fill-opacity="0.72" />
+              <polygon points="162,-1.6 171,-2 171,7.6 162,8.3" fill="#E62E2D" fill-opacity="0.52" />
+              <polygon points="175,-2 183,-2.2 183,6.2 175,6.8" fill="#E62E2D" fill-opacity="0.32" />
+              <polygon points="187,-2.2 194,-2.2 194,5 187,5.5" fill="#E62E2D" fill-opacity="0.16" />
+            </svg>
+            <span class="fallback-wordmark">24CRAFT</span>
+          </div>
+        </div>
+
+        <h1 class="hero-headline">
+          Great films don't need connections. They need the right team.
+        </h1>
+
+        <p class="hero-sub">
+          A crew-building platform across all 24 crafts for indie filmmakers, weekend shooters, and creators balancing real jobs, tight budgets, and late-night prep. No gatekeepers. No cold-DM spam.
+        </p>
+
+        <div class="hero-cta-stack">
+          <button id="btn-start" type="button" class="btn btn--primary btn--full">
+            <span>Join Waitlist &amp; Shape the App</span>
+            <svg class="btn-arrow" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <path d="M4 10h12M11 5l5 5-5 5" />
+            </svg>
+          </button>
+
+          <p class="hero-privacy">
+            <svg class="icon-lock" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+            </svg>
+            <span>Free access. Private until both sides accept.</span>
+          </p>
+        </div>
+
+        <p id="hero-resume-wrap" class="hero-resume hidden">
+          Picked up where you left off.
+          <button id="btn-resume" type="button" class="text-link">Resume draft</button>
+          <span aria-hidden="true">&middot;</span>
+          <button id="btn-reset-draft" type="button" class="text-link">Start fresh</button>
+        </p>
+      </main>
+
+      <footer class="hero-footer">
+        <span>ALL 24 CRAFTS</span>
+        <span class="dot-sep" aria-hidden="true">/</span>
+        <span>~2 MIN R&amp;D</span>
+        <span class="dot-sep" aria-hidden="true">/</span>
+        <span>BUILT WITH CREATORS</span>
+      </footer>
+    </section>
+
+    <!-- ==================== VIEW 2: 8-STEP SURVEY ==================== -->
+    <section id="view-survey" class="view view--survey" aria-label="24Craft R&D Survey" hidden>
+      <header class="survey-header">
+        <div class="survey-header-row">
+          <button id="btn-home" type="button" class="logo-header-btn" aria-label="Back to home">
+            <img
+              src="./24craft-logo-transparent.png"
+              alt="24Craft"
+              class="logo-header-img"
+              width="816"
+              height="360"
+              decoding="async"
+            />
+          </button>
+          <div class="step-counter" aria-live="polite">
+            <span id="step-num">01</span>
+            <span class="step-slash">/</span>
+            <span class="step-total">08</span>
+          </div>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1" id="progress-bar-wrap">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </header>
+
+      <main class="survey-main">
+        <form id="survey-form" novalidate>
+          <div id="step-container" class="step-container" tabindex="-1"></div>
+
+          <!-- Inline validation or submission error -->
+          <div id="form-error" class="inline-alert inline-alert--error" role="alert" hidden></div>
+
+          <!-- Persistent bottom navigation inside survey -->
+          <div class="survey-actions">
+            <button id="btn-back" type="button" class="btn btn--secondary">
+              <svg class="btn-arrow-left" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                <path d="M16 10H4M9 15l-5-5 5-5" />
+              </svg>
+              <span>Back</span>
+            </button>
+            <button id="btn-next" type="button" class="btn btn--primary btn--grow">
+              <span id="btn-next-label">Next</span>
+              <svg id="btn-next-icon" class="btn-arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" />
+              </svg>
+              <span id="btn-spinner" class="spinner" aria-hidden="true" hidden></span>
+            </button>
+          </div>
+        </form>
+      </main>
+    </section>
+
+    <!-- ==================== VIEW 3: SUCCESS & PASS CARD ==================== -->
+    <section id="view-success" class="view view--success" aria-label="Founding Member Pass" hidden>
+      <header class="success-topbar">
+        <img
+          src="./24craft-logo-transparent.png"
+          alt="24Craft"
+          class="logo-header-img"
+          width="816"
+          height="360"
+          decoding="async"
+        />
+        <span class="status-pill">
+          <span class="rec-dot" aria-hidden="true"></span>
+          <span>PASS ISSUED</span>
+        </span>
+      </header>
+
+      <main class="success-main">
+        <p id="preview-mode-banner" class="preview-banner" hidden>
+          LOCAL PREVIEW &mdash; ADD <code>GOOGLE_SCRIPT_URL</code> IN <code>app.js</code> TO SAVE LIVE TO SHEETS.
+        </p>
+
+        <div class="success-intro">
+          <p class="mono-label">YOU'RE IN. NO ALGORITHM, NO WAITLIST GAMES.</p>
+          <p class="success-sub">
+            Your Founding Member invite just landed. Save it or pass it along to your crew.
+          </p>
+        </div>
+
+        <!-- Physical 3D Layered Envelope + Luminous Spectrum Editorial Card -->
+        <div id="envelope-scene" class="envelope-scene" aria-label="Founding Member Invitation Card">
+          <div class="envelope-ambient" aria-hidden="true"></div>
+
+          <div class="envelope-assembly">
+            <!-- 1. Back matte paper body & inner pocket mouth -->
+            <div class="envelope-back" aria-hidden="true">
+              <div class="envelope-grain"></div>
+              <div class="envelope-interior-shadow"></div>
+            </div>
+
+            <!-- 2. Top triangular flap (hinges upward in 3D on reveal) -->
+            <div class="envelope-flap" aria-hidden="true">
+              <svg viewBox="0 0 460 175" preserveAspectRatio="none" class="envelope-flap-svg">
+                <defs>
+                  <linearGradient id="envFlapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#1E1E24" />
+                    <stop offset="55%" stop-color="#17171C" />
+                    <stop offset="100%" stop-color="#121216" />
+                  </linearGradient>
+                  <linearGradient id="envFlapEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="rgba(255,255,255,0.03)" />
+                    <stop offset="50%" stop-color="rgba(255,255,255,0.12)" />
+                    <stop offset="100%" stop-color="rgba(255,255,255,0.03)" />
+                  </linearGradient>
+                </defs>
+                <path d="M0,0 L460,0 L242,158 Q230,167 218,158 Z" fill="url(#envFlapGrad)" />
+                <path d="M0,0 L218,158 Q230,167 242,158 L460,0" fill="none" stroke="url(#envFlapEdge)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+              </svg>
+            </div>
+
+            <!-- 3. Inner spectrum glow blooming from inside the envelope pocket -->
+            <div class="envelope-inner-glow" aria-hidden="true"></div>
+
+            <!-- 4. Clipped rising card slot (bottom naturally concealed inside pocket) -->
+            <div class="card-slot">
+              <article id="pass-card" class="invite-card">
+                <div class="invite-card-wash" aria-hidden="true"></div>
+                <div class="invite-card-sheen" aria-hidden="true"></div>
+                <div class="invite-card-grain" aria-hidden="true"></div>
+
+                <!-- Thin 4-color 24Craft spectrum prism strip with tapering film frames -->
+                <div class="pass-spectrum-strip" aria-hidden="true">
+                  <span class="pass-prism-main"></span>
+                  <span class="pass-prism-seg pass-prism-seg--1"></span>
+                  <span class="pass-prism-seg pass-prism-seg--2"></span>
+                  <span class="pass-prism-seg pass-prism-seg--3"></span>
+                  <span class="pass-prism-seg pass-prism-seg--4"></span>
+                  <span class="pass-prism-seg pass-prism-seg--5"></span>
+                </div>
+
+                <div class="invite-card-inner">
+                  <!-- Crisp camera viewfinder brackets framing the editorial content -->
+                  <span class="vf-bracket vf-bracket--tl" aria-hidden="true"></span>
+                  <span class="vf-bracket vf-bracket--tr" aria-hidden="true"></span>
+                  <span class="vf-bracket vf-bracket--bl" aria-hidden="true"></span>
+                  <span class="vf-bracket vf-bracket--br" aria-hidden="true"></span>
+
+                  <div class="logo-card-wrap">
+                    <img
+                      id="card-logo-img"
+                      src="./24craft-logo-transparent.png"
+                      alt="24Craft"
+                      class="logo-card-img"
+                      width="816"
+                      height="360"
+                      decoding="async"
+                    />
+                  </div>
+
+                  <p class="invite-eyebrow">FOUNDING MEMBER PASS</p>
+
+                  <h2 id="pass-hook" class="invite-headline">
+                    Director, your next frame is waiting.
+                  </h2>
+
+                  <p id="pass-meta-line" class="invite-meta-line">
+                    DIRECTION &middot; CITY &middot; PASS #24C-0000
+                  </p>
+
+                  <div class="invite-divider" aria-hidden="true"></div>
+
+                  <p class="invite-subtext">
+                    Follow <strong>@24_craft</strong> and <strong>@twenty4CRAFT</strong> for first call sheets, crew drops, and behind-the-scenes build logs.
+                  </p>
+
+                  <p class="invite-privacy">
+                    <svg class="icon-lock" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                      <rect x="4" y="11" width="16" height="10" />
+                      <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                    </svg>
+                    <span>PRIVATE UNTIL BOTH SIDES ACCEPT</span>
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <!-- 5. Front matte paper pocket with realistic folded diagonal lighting -->
+            <div class="envelope-pocket" aria-hidden="true">
+              <div class="envelope-card-shadow"></div>
+              <svg viewBox="0 0 460 144" preserveAspectRatio="none" class="envelope-pocket-svg">
+                <defs>
+                  <linearGradient id="envLeftWing" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#19191F" />
+                    <stop offset="100%" stop-color="#121216" />
+                  </linearGradient>
+                  <linearGradient id="envRightWing" x1="100%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#1E1E25" />
+                    <stop offset="100%" stop-color="#141419" />
+                  </linearGradient>
+                  <linearGradient id="envBottomFold" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#18181E" />
+                    <stop offset="40%" stop-color="#131318" />
+                    <stop offset="100%" stop-color="#0E0E12" />
+                  </linearGradient>
+                  <linearGradient id="envRimLight" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="rgba(255,255,255,0.10)" />
+                    <stop offset="50%" stop-color="rgba(255,255,255,0.03)" />
+                    <stop offset="100%" stop-color="rgba(255,255,255,0.10)" />
+                  </linearGradient>
+                </defs>
+                <!-- Left diagonal wing -->
+                <polygon points="0,0 230,90 0,144" fill="url(#envLeftWing)" />
+                <!-- Right diagonal wing -->
+                <polygon points="460,0 230,90 460,144" fill="url(#envRightWing)" />
+                <!-- Bottom folded flap overlapping the wings softly -->
+                <polygon points="0,144 214,66 230,58 246,66 460,144" fill="url(#envBottomFold)" />
+                <!-- Ultra-subtle tactile paper edge catchlights (zero wireframe boxes) -->
+                <polyline points="0,0 230,86 460,0" fill="none" stroke="url(#envRimLight)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+                <polyline points="0,144 214,66 230,58 246,66 460,144" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1" vector-effect="non-scaling-stroke" />
+              </svg>
+              <div class="envelope-grain"></div>
+              <span class="envelope-seal-line">
+                <span class="rec-dot" aria-hidden="true"></span>
+                <span id="envelope-pass-stamp">WAITLIST LOCKED</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="envelope-replay-row">
+            <button id="btn-replay-reveal" type="button" class="text-link">
+              Replay envelope reveal
+            </button>
+          </div>
+        </div>
+
+        <!-- Direct Community Links (standard <a> tags, zero popups/modals) -->
+        <div class="community-section">
+          <p class="mono-label community-label">FOLLOW THE BUILD &amp; FIRST CALL SHEETS</p>
+          <div class="community-grid">
+            <a
+              id="link-instagram"
+              href="https://www.instagram.com/24_craft/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="community-btn"
+            >
+              <svg class="community-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+              </svg>
+              <span class="community-text">
+                <span class="community-name">Instagram</span>
+                <span id="handle-instagram" class="community-handle">@24_craft</span>
+              </span>
+              <svg class="external-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M6 3h7v7M13 3L5 11" />
+              </svg>
+            </a>
+
+            <a
+              id="link-youtube"
+              href="https://www.youtube.com/@twenty4CRAFT"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="community-btn"
+            >
+              <svg class="community-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2.5" y="5" width="19" height="14" rx="4" />
+                <polygon points="10,9 15.5,12 10,15" fill="currentColor" stroke="none" />
+              </svg>
+              <span class="community-text">
+                <span class="community-name">YouTube</span>
+                <span id="handle-youtube" class="community-handle">@twenty4CRAFT</span>
+              </span>
+              <svg class="external-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M6 3h7v7M13 3L5 11" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card Save & Group Invite Actions -->
+        <div class="success-actions">
+          <button id="btn-download-pass" type="button" class="btn btn--primary btn--full">
+            <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <path d="M10 3v10M6 9l4 4 4-4M4 16h12" />
+            </svg>
+            <span id="btn-download-label">Save Pass as PNG</span>
+          </button>
+
+          <button id="btn-copy-invite" type="button" class="btn btn--secondary btn--full">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true">
+              <rect x="7" y="7" width="10" height="10" />
+              <path d="M4 13H3V3h10v1" />
+            </svg>
+            <span id="btn-copy-label">Copy Invite Message for Groups</span>
+          </button>
+        </div>
+
+        <p id="copy-feedback" class="copy-feedback" aria-live="polite" hidden></p>
+
+        <div class="success-reset-row">
+          <button id="btn-new-entry" type="button" class="text-link">
+            Update answers or submit for a crewmate
+          </button>
+        </div>
+      </main>
+    </section>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
